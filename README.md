@@ -1,6 +1,6 @@
 # AI4Dev Gcloud Monitor
 
-`AI4Dev Gcloud Monitor` adds a compact VS Code status-bar monitor and controls for the existing Linux tunnel installation. It runs locally on Windows through WSL or directly in a Remote WSL extension host.
+`AI4Dev Gcloud Monitor` adds a compact VS Code status-bar monitor and controls for the existing Linux tunnel installation. It runs locally on Windows through WSL, natively on macOS, or directly in a Remote WSL extension host. On macOS the tunnel commands run directly in `bash`; the `ai4devGcloudMonitor.wslDistro` setting is Windows-only and unused elsewhere.
 
 ## Use
 
